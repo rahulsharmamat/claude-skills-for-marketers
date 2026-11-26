@@ -1,6 +1,6 @@
 # Claude Skills for Marketers
 
-Ready-to-use [Claude skills](https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview) for the work marketing teams do every week: briefs, LinkedIn posts, content repurposing, SEO briefs and ad compliance checks.
+Ready-to-use [Claude skills](https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview) for the work marketing teams do every week: briefs, LinkedIn posts, content repurposing, SEO briefs, ad compliance checks and a fully automated daily blog.
 
 Built by [Rahul Sharma](https://github.com/RjRahulSharma01), founder of [Instant Production](https://instantproduction.in) and co-founder & CMO of [Hireonix AI](https://hireonixai.com). These are the instructions I give Claude so it works like a trained member of my team instead of a blank chatbot.
 
@@ -16,6 +16,7 @@ A skill is a folder with a `SKILL.md` file: a short description that tells Claud
 | [linkedin-voice-post](skills/linkedin-voice-post/SKILL.md) | Write LinkedIn posts that sound like you | A voice profile from your past posts, then three drafts per idea |
 | [content-repurposer](skills/content-repurposer/SKILL.md) | Get a week of content from one blog, video or podcast | LinkedIn, X, carousel, short-video scripts, newsletter and quote cards |
 | [seo-content-brief](skills/seo-content-brief/SKILL.md) | Rank for a keyword and get cited by AI assistants | Intent, outline, questions to answer, internal links and schema |
+| [daily-blog-autopilot](skills/daily-blog-autopilot/SKILL.md) | Publish a researched, on-brand blog post every day without touching it | A sourced 1,000+ word article and original banner, committed to your site's GitHub repo |
 | [india-ad-compliance-check](skills/india-ad-compliance-check/SKILL.md) | Check ads and influencer posts before they go live in India | A risk table with fixes and a clear verdict |
 
 ## How to install
