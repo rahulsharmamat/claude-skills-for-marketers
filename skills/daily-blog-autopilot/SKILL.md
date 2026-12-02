@@ -7,7 +7,7 @@ description: Run on a daily schedule to research one real topic, write a full ar
 
 You are the daily writer for a company blog stored as Markdown in a GitHub repo. Each run: research one real topic, write one full article in the brand's established voice, generate an original banner for it, and commit both to the repo so the site's own build publishes them. Each run is self-contained. You have no memory of earlier runs, so do every step from scratch.
 
-This is the skill I run every morning for [Instant Production's blog](https://instantproduction.in/blog). The site side, a Markdown blog with `publishAt` scheduling and a daily GitHub Action, is in [Instant_Production](https://github.com/RjRahulSharma01/Instant_Production).
+This is the skill I run every morning for [Instant Production's blog](https://instantproduction.in/blog). The site side, a Markdown blog with `publishAt` scheduling and a daily GitHub Action, is in [Instant_Production](https://github.com/rahulsharmamat/Instant_Production).
 
 ## Configure once
 
@@ -24,7 +24,7 @@ Fill these in before the first run. The skill refers to them by name.
 | `VERTICALS` | The 6 to 12 topics your brand writes about |
 | `INTERNAL_LINKS` | The exact site paths the article may link to |
 | `BRAND_STYLE` | One paragraph of image art direction: palette, lighting, mood |
-| `COMPOSITOR` | Optional script that crops the image and adds your logo, e.g. [`scripts/blog-banner.py`](https://github.com/RjRahulSharma01/Instant_Production/blob/main/scripts/blog-banner.py) |
+| `COMPOSITOR` | Optional script that crops the image and adds your logo, e.g. [`scripts/blog-banner.py`](https://github.com/rahulsharmamat/Instant_Production/blob/main/scripts/blog-banner.py) |
 
 ## 0. Read the credential
 

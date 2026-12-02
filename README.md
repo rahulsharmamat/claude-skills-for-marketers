@@ -2,7 +2,7 @@
 
 Ready-to-use [Claude skills](https://docs.anthropic.com/en/docs/agents-and-tools/agent-skills/overview) for the work marketing teams do every week: briefs, LinkedIn posts, content repurposing, SEO briefs, ad compliance checks and a fully automated daily blog.
 
-Built by [Rahul Sharma](https://github.com/RjRahulSharma01), founder of [Instant Production](https://instantproduction.in) and co-founder & CMO of [Hireonix AI](https://hireonixai.com). These are the instructions I give Claude so it works like a trained member of my team instead of a blank chatbot.
+Built by [Rahul Sharma](https://github.com/rahulsharmamat), founder of [Instant Production](https://instantproduction.in) and co-founder & CMO of [Hireonix AI](https://hireonixai.com). These are the instructions I give Claude so it works like a trained member of my team instead of a blank chatbot.
 
 ## What's a skill?
 
@@ -30,7 +30,7 @@ A skill is a folder with a `SKILL.md` file: a short description that tells Claud
 **In Claude Code**
 
 ```bash
-git clone https://github.com/RjRahulSharma01/claude-skills-for-marketers.git
+git clone https://github.com/rahulsharmamat/claude-skills-for-marketers.git
 mkdir -p ~/.claude/skills
 cp -r claude-skills-for-marketers/skills/* ~/.claude/skills/
 ```
