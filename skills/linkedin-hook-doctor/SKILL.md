@@ -21,7 +21,9 @@ On LinkedIn, most readers decide from the first two or three lines whether to ta
 | No weak opener | 15 | No "I'm thrilled to announce", "Hey everyone", "In today's fast-paced world", "Did you know" |
 | Clean | 10 | No buzzwords, hashtags, links, engagement bait ("comment YES") or emoji pile-ups in the hook |
 
-80+ is strong, 60 to 79 is OK, under 60 is weak.
+80+ is strong, 60 to 79 is OK, under 60 is weak. Two overrides: a hook with neither a specific detail nor any tension is graded weak whatever its score, because avoiding mistakes isn't the same as making someone stop scrolling; and a stock opener ("I'm thrilled to announce") is never graded strong.
+
+The same scorer runs live in the LinkedIn post composer as a Chrome extension: [hook-doctor](https://github.com/rahulsharmamat/hook-doctor).
 
 ## Steps
 

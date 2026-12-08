@@ -70,6 +70,16 @@ class TestScore(unittest.TestCase):
         self.assertEqual(check(score_hook("Your pipeline is lying to you"), "reader focus").points, 10)
         self.assertEqual(check(score_hook("I quit my job and my team cried"), "reader focus").points, 3)
 
+    def test_no_number_and_no_tension_is_weak_whatever_the_score(self):
+        r = score_hook("The button is blue")
+        self.assertGreaterEqual(r.score, 60)
+        self.assertEqual(r.grade, "weak")
+
+    def test_weak_opener_caps_grade_at_ok(self):
+        r = score_hook("I'm thrilled to announce our launch\n\nIt took us 14 months and three failed betas.")
+        self.assertGreaterEqual(r.score, 80)
+        self.assertEqual(r.grade, "ok")
+
     def test_empty_post_raises(self):
         with self.assertRaises(ValueError):
             score_hook("   \n ")

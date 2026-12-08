@@ -192,6 +192,14 @@ def score_hook(post: str) -> Report:
 
     total = sum(c.points for c in checks)
     grade = "strong" if total >= 80 else "ok" if total >= 60 else "weak"
+    # A hook with no number and no tension can still dodge every penalty and land
+    # in the 60s. Avoiding mistakes isn't enough: without a hook, it's weak.
+    hooked = any(c.points for c in checks if c.name in ("specific", "tension"))
+    if not hooked:
+        grade = "weak"
+    # "I'm thrilled to announce" is the line readers skip, so it can't be strong.
+    elif grade == "strong" and weak:
+        grade = "ok"
     return Report(hook=hook, score=total, grade=grade, checks=checks, fixes=fixes)
 
 
