@@ -1,0 +1,25 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run every skill's tests
+        run: |
+          set -e
+          for dir in skills/*/scripts; do
+            if ls "$dir"/test_*.py >/dev/null 2>&1; then
+              echo "::group::$dir"
+              python -m unittest discover -s "$dir" -p "test_*.py" -v
+              echo "::endgroup::"
+            fi
+          done
